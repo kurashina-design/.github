@@ -21,6 +21,5 @@ that requires additional terms will state them in its own contributing guide.
 ## Project-specific instructions
 
 Follow the target repository's README and CONTRIBUTING.
-Project-specific instructions take precedence over this organization-wide
-default.
+Project-specific instructions take precedence over this shared default.
 

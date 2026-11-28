@@ -14,5 +14,5 @@ Kurashina Designのプロジェクトでは、CLAやDCOを一律には要求し�
 
 ## プロジェクト固有の指示
 
-対象リポジトリのREADMEとCONTRIBUTINGに従ってください。プロジェクト固有の指示は、このOrganization共通の既定方針より優先されます。
+対象リポジトリのREADMEとCONTRIBUTINGに従ってください。プロジェクト固有の指示は、この共通の既定方針より優先されます。
 

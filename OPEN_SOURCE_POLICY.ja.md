@@ -40,7 +40,7 @@ Kurashina Designのプロジェクトでは、現時点でContributor License Ag
 
 製品のLICENSEの著作権表示には、プロジェクトの著作権者のみを記載し、個々の貢献はリポジトリの履歴で記録します。貢献者は、自分が実質的に作成したファイルに独自の著作権表示を含めることができ、その表示を削除してはなりません。
 
-GitHubでは、リポジトリ固有のCONTRIBUTINGファイルがOrganizationの既定ファイルに優先して表示されます。そのため、各製品のCONTRIBUTINGファイルには、上記の貢献条件を記載するか、この方針へリンクします。
+GitHubでは、リポジトリ固有のCONTRIBUTINGファイルが、`kurashina-design/.github` リポジトリの既定ファイルに優先して表示されます。そのため、各製品のCONTRIBUTINGファイルには、上記の貢献条件を記載するか、この方針へリンクします。
 
 ## 第三者のコード
 
@@ -65,7 +65,7 @@ GitHubでは、リポジトリ固有のCONTRIBUTINGファイルがOrganization�
 }
 ```
 
-`oss@kurashina.jp` はオープンソースプロジェクトの公開用の連絡先です。作者の `url` は、実際に表示できるウェブサイトがある場合だけ記載します。Gitコミットには、実際にコミットした個人を `Tomohiro Kaneda` のように記録します。公開リポジトリでは、個人のメールアドレスを公開履歴に残さないよう、GitHubが提供する作者の `noreply` アドレス（`ID+USERNAME@users.noreply.github.com`）を使用します。`noreply` アドレスは受信できないため、サポート、パッケージ、アカウント復旧の連絡先には使用しません。Organizationやパッケージスコープの識別子には、引き続き `kurashina-design` を使用できます。
+`oss@kurashina.jp` はオープンソースプロジェクトの公開用の連絡先です。作者の `url` は、実際に表示できるウェブサイトがある場合だけ記載します。Gitコミットには、実際にコミットした個人を `Tomohiro Kaneda` のように記録します。公開リポジトリでは、個人のメールアドレスを公開履歴に残さないよう、GitHubが提供する作者の `noreply` アドレス（`ID+USERNAME@users.noreply.github.com`）を使用します。`noreply` アドレスは受信できないため、サポート、パッケージ、アカウント復旧の連絡先には使用しません。GitHubのアカウントやパッケージスコープの識別子には、引き続き `kurashina-design` を使用できます。
 
 ## 商標と公式性
 

@@ -63,8 +63,8 @@ holder; individual contributions are recorded in the repository history.
 Contributors may include their own copyright notice in files they
 substantially author, and such notices must not be removed.
 
-On GitHub, a repository's own CONTRIBUTING file replaces the organization's
-default file. Each product's CONTRIBUTING file must therefore state the
+On GitHub, a repository's own CONTRIBUTING file replaces the default file in
+the `kurashina-design/.github` repository. Each product's CONTRIBUTING file must therefore state the
 contribution term above or link to this policy.
 
 ## Third-party code
@@ -112,8 +112,8 @@ for the author only when it points to a working website. Git commits should iden
 `noreply` address (`ID+USERNAME@users.noreply.github.com`) so that a personal
 email address is not recorded in public history. The `noreply` address cannot
 receive email and is not used as a support, package, or account-recovery
-contact. Account identifiers such as `kurashina-design` remain appropriate for
-organization and package scopes.
+contact. The identifier `kurashina-design` remains appropriate for the GitHub account
+and package scopes.
 
 ## Trademarks and endorsement
 
