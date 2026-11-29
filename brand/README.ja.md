@@ -28,6 +28,15 @@ https://raw.githubusercontent.com/kurashina-design/.github/main/brand/kurashina-
 
 GitHubからファイルを読み込まずに動く必要があるウェブサイトやアプリでは、複製を同梱できます。ファイルは変更せずに複製し、ここのファイルが変わったら複製も更新してください。
 
+GitHubのREADMEなど、ライトとダークの両方のテーマで表示されるMarkdownでは、ロゴが見えなくならないよう配色に応じて切り替えます。
+
+```html
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kurashina-design/.github/main/brand/kurashina-design-logo-white.svg">
+  <img src="https://raw.githubusercontent.com/kurashina-design/.github/main/brand/kurashina-design-logo.svg" alt="Kurashina Design" width="240">
+</picture>
+```
+
 ## 利用条件
 
 これらのファイルは、Kurashina Design製品のオープンソースライセンスの対象ではありません。詳細なロゴ利用条件はまだ定めていません。定めるまでは[ブランド方針](../BRAND.ja.md)に従い、原プロジェクトの識別や帰属表示に合理的に必要な範囲でのみ使用し、変更した製品をKurashina Designの公式リリースであるかのように表示しないでください。商標登録済みであるとは表示していません。

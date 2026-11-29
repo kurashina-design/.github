@@ -33,6 +33,16 @@ A website or app that must work without loading files from GitHub may include a
 copy instead. Copy the files unchanged, and update the copies when these files
 change.
 
+In Markdown that is shown in both light and dark themes, such as a GitHub
+README, switch the logo with the color scheme so that it stays visible:
+
+```html
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kurashina-design/.github/main/brand/kurashina-design-logo-white.svg">
+  <img src="https://raw.githubusercontent.com/kurashina-design/.github/main/brand/kurashina-design-logo.svg" alt="Kurashina Design" width="240">
+</picture>
+```
+
 ## Terms
 
 These files are not covered by the open-source licenses of Kurashina Design
