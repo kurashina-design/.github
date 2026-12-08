@@ -115,6 +115,18 @@ receive email and is not used as a support, package, or account-recovery
 contact. The identifier `kurashina-design` remains appropriate for the GitHub account
 and package scopes.
 
+## Website analytics
+
+Project websites and documentation sites do not use analytics. They set no
+cookies that identify visitors and load no scripts that send browsing data to
+outside services. Usage is understood from aggregate figures available outside
+the sites, such as package registry download counts and GitHub traffic
+statistics.
+
+If analytics become necessary in the future, cookie-based analytics will still
+not be used. Before any cookieless analytics are added, this policy will be
+updated and each site will describe the data it sends.
+
 ## Trademarks and endorsement
 
 An open-source software license does not by itself define permission to use
@@ -133,6 +145,7 @@ Each public project should:
 - link to this policy for shared rationale;
 - state the contribution term, or link to this policy, in its own CONTRIBUTING
   file, together with any project-specific contribution terms;
+- keep analytics off its website;
 - preserve third-party license and attribution notices, and include
   `THIRD_PARTY_NOTICES.md` in published packages when third-party code is
   included.
