@@ -1,0 +1,27 @@
+name: Check site
+description: Fail when a generated website has no usable sitemap.xml or robots.txt.
+
+# Every Kurashina Design website runs this between generating the site and
+# uploading it, so a site without a sitemap is never deployed:
+#
+#   - uses: kurashina-design/.github/actions/check-site@main
+#     with:
+#       path: site/.output/public
+#       origin: https://example.kurashina.jp
+
+inputs:
+  path:
+    description: Folder with the generated site, relative to the workspace.
+    required: true
+  origin:
+    description: The site's origin, such as https://example.kurashina.jp.
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        SITE_PATH: ${{ inputs.path }}
+        SITE_ORIGIN: ${{ inputs.origin }}
+      run: node "$GITHUB_ACTION_PATH/check-site.mjs" "$SITE_PATH" "$SITE_ORIGIN"
